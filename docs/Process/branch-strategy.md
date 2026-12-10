@@ -1,6 +1,6 @@
 # Branch Strategy
 
-GIRAF uses trunk-based development. Each repo has a single default branch that represents the latest stable code.
+GIRAF uses trunk-based development. Each repo has a single default branch that represents the latest stable code. GitHub shows which branch that is on the repository's front page.
 
 ## Branch Naming
 
@@ -12,18 +12,6 @@ GIRAF uses trunk-based development. Each repo has a single default branch that r
 | `chore/description` | Maintenance, CI, dependencies |
 
 Include the issue number when one exists.
-
-## Default Branches
-
-| Repository | Default Branch |
-|------------|----------------|
-| giraf-core | `main` |
-| weekplanner | `main` |
-| visual-tangible-artefacts | `dev-main` |
-| foodplanner | `staging` |
-| foodplanner-api | `staging` |
-| wiki | `master` |
-| deploy | `main` |
 
 ## Workflow
 
