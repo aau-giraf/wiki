@@ -12,7 +12,7 @@ For general workflow and guidelines, see the [organization CONTRIBUTING.md](http
 ### Local Development
 
 ```bash
-pip install mkdocs-material mkdocs-awesome-pages-plugin
+pip install -r requirements.txt
 mkdocs serve                  # Dev server at localhost:8000
 ```
 

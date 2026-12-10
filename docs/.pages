@@ -1,9 +1,5 @@
 arrange:
     - index.md
-    - ...
-    - Onboarding
+    - accounts_and_access.md
     - Process
-    - Repositories
     - Legal
-    - About
-    - Wiki
