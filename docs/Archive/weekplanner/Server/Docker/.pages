@@ -1,5 +1,0 @@
-arrange:
-    - "index.md"
-    - ...
-    - "general_information.md"
-    - "Docker_Swarm"

@@ -37,7 +37,7 @@ If you find a bug or have a feature idea:
 
 ## 2. Branching
 
-GIRAF uses [trunk-based development](../Process/branch-strategy.md). Each repo has a single default branch — branch from it, PR back to it.
+GIRAF uses trunk-based development. Each repo has a single default branch — branch from it, PR back to it. GitHub shows which branch that is on the repository's front page.
 
 Create feature branches from the repo's default branch:
 
@@ -46,7 +46,25 @@ git checkout main
 git checkout -b feat/123-short-description
 ```
 
-**Naming:** `feat/123-description`, `fix/123-description`, `docs/description`, or `chore/description`. See [Branch Strategy](../Process/branch-strategy.md) for details.
+### Branch Naming
+
+| Prefix | Use |
+|--------|-----|
+| `feat/123-description` | New features |
+| `fix/123-description` | Bug fixes |
+| `docs/description` | Documentation changes |
+| `chore/description` | Maintenance, CI, dependencies |
+
+Include the issue number when one exists.
+
+### Commit Messages
+
+Use [Conventional Commits](https://www.conventionalcommits.org/):
+
+- `feat: add citizen validation`
+- `fix: handle null pictogram ID`
+- `docs: update API examples`
+- `chore: bump .NET to 8.0.4`
 
 ---
 

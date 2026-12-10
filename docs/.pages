@@ -1,10 +1,5 @@
 arrange:
     - index.md
-    - ...
-    - Onboarding
+    - accounts_and_access.md
     - Process
-    - Architecture
-    - Development
     - Legal
-    - About
-    - Archive

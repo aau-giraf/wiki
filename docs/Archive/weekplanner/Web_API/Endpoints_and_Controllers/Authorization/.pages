@@ -1,4 +1,0 @@
-arrange:
-    - "index.md"
-    - ...
-    - "token_authentication.md"
