@@ -14,7 +14,7 @@ GIRAF is an umbrella term for digital tools developed for autistic children with
 
 1. **Get access to accounts** — See [Accounts & Access](accounts_and_access.md)
 2. **Join communication channels** — See [Tools](tools.md)
-3. **Understand the ecosystem** — See [Architecture Overview](../Development/architecture.md)
+3. **Understand the ecosystem** — See [Architecture Overview](../Architecture/index.md)
 4. **Learn how we work** — See [Process](../Process/index.md)
 
 ## Need Help

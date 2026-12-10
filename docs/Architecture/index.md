@@ -10,7 +10,7 @@ graph TD
     CoreDB[(PostgreSQL 16)]
     Core --- CoreDB
 
-    WP["weekplanner<br/>.NET 8 + Expo/RN<br/>:5171"]
+    WP["weekplanner<br/>.NET 8 + Flutter<br/>:5171"]
     WPDB[(PostgreSQL 15)]
     WP --- WPDB
     WP -->|JWT validation<br/>citizen/grade/pictogram lookup| Core
@@ -36,7 +36,7 @@ graph TD
 | System | Port | Tech Stack | Database | Default Branch | Repo |
 |--------|------|------------|----------|----------------|------|
 | giraf-core | 8000 | Django + Ninja | PostgreSQL 16 | `main` | [giraf-core](https://github.com/aau-giraf/giraf-core) |
-| weekplanner | 5171 | .NET 8 + Expo/RN | PostgreSQL 15 | `main` | [weekplanner](https://github.com/aau-giraf/weekplanner) |
+| weekplanner | 5171 | .NET 8 + Flutter | PostgreSQL 15 | `main` | [weekplanner](https://github.com/aau-giraf/weekplanner) |
 | VTA API | 5192 | .NET 8 | MySQL 8 | `dev-main` | [visual-tangible-artefacts](https://github.com/aau-giraf/visual-tangible-artefacts) |
 | VTA SyncService | 5002 | .NET 8 + SignalR | — | `dev-main` | (same repo) |
 | giraf-ai | — | FastAPI (Python) | — | `main` | [giraf-ai](https://github.com/aau-giraf/giraf-ai) |

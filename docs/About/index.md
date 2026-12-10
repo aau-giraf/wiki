@@ -10,3 +10,7 @@ The applications are created in close cooperation with [Børnehaven Birken (Kind
 at Aalborg Municipality. 
 
 **Source**: https://giraf.cs.aau.dk/en/about-giraf/
+
+## Historical archive
+
+Handover documents, release notes, and legacy documentation from 2018–2020 are preserved on the [`archive`](https://github.com/aau-giraf/wiki/tree/archive/docs/Archive) branch of this repository.

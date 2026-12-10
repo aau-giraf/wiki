@@ -1,8 +1,0 @@
-arrange:
-    - "index.md"
-    - ...
-    - "architecture.md"
-    - "Backend"
-    - "Endpoints_and_Controllers"
-    - "settings.md"
-    - "Testing.md"

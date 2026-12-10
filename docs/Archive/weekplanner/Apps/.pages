@@ -1,6 +1,0 @@
-arrange:
-  - "index.md"
-  - ...
-  - "Guidelines"
-  - "release_guide.md"
-  - "test.md"

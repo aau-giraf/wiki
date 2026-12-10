@@ -47,4 +47,4 @@ Check with your supervisor about current infrastructure needs.
 
 ## Historical Notes
 
-For legacy access information (Portainer, old Google Drive, etc.), see the [Archive](../Archive/index.md).
+For legacy access information (Portainer, old Google Drive, etc.), see the [archive branch](https://github.com/aau-giraf/wiki/tree/archive/docs/Archive).
